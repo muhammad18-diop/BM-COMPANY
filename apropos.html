@@ -8,7 +8,7 @@
     <link rel="shortcut icon" href="image/bmcompany.jpeg" type="image/x-icon">
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
-<!-- Flowbite CSS -->
+
   <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet"/>
   <link rel="stylesheet"href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,7 +19,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   
-  <!-- Flowbite CSS -->
+
   <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet"/>
   <link rel="stylesheet"href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
 <script>
@@ -235,11 +235,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     
     <nav class="bg-slate-800 fixed w-full z-20 top-0 start-0 border-b border-default overflow-hidden">
   
-  <!-- Style CSS dédié aux très petits écrans (< 400px) -->
+ 
   <style>
     @media (max-width: 400px) {
       .brand-title {
-        font-size: 0.875rem !important; /* Réduit la taille du titre BM COMPANY */
+        font-size: 0.875rem !important; 
       }
       .nav-container {
         padding-left: 0.5rem !important;
@@ -247,26 +247,26 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         gap: 0.25rem !important;
       }
       .logo-img {
-        height: 1.25rem !important; /* Réduit très légèrement l'image du logo */
+        height: 1.25rem !important; 
       }
     }
   </style>
 
   <div class="nav-container max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 gap-2 md:gap-0">
     
-    <!-- Logo & Titre (Resserrés pour petits écrans) -->
+  
     <a href="#" class="flex items-center space-x-2 sm:space-x-3 rtl:space-x-reverse min-w-0 shrink">
         <img src="image/logo bm.png" class="logo-img h-7 shrink-0" alt="Logo BM Company" />
         <span class="brand-title self-center text-lg sm:text-xl text-heading font-semibold text-gray-200 truncate">BM COMPANY</span>
     </a>
 
-    <!-- Bouton Burger (S'assure de ne jamais shrink/disparaître) -->
+    
     <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-white rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary shrink-0 ml-auto" aria-controls="navbar-default" aria-expanded="false">
         <span class="sr-only">Open main menu</span>
         <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
     </button>
 
-    <!-- Menu déroulant -->
+   
     <div class="hidden w-full md:block md:w-auto" id="navbar-default">
       <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
         <li>
@@ -303,11 +303,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         .animate-scroll-fast {
             display: flex;
             width: 200%;
-            animation: scrollBackground 7.5s linear infinite; /* Passé de 15s à 7.5s pour aller plus vite */
+            animation: scrollBackground 7.5s linear infinite; 
         }
     </style>
 
-    <!-- Arrière-plan Carrousel d'Images en Défilement Rapide -->
+
     <div class="absolute inset-0 z-0 overflow-hidden">
         <div class="animate-scroll-fast h-full">
             
@@ -318,7 +318,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 <img src="image/image3.jpeg" class="w-1/3 h-full object-cover" alt="Textile et Personnalisation">
             </div>
 
-            <!-- Deuxième groupe d'images (Duplicata exact pour la boucle infinie sans saut) -->
+         
             <div class="flex w-1/2 h-full">
                 <img src="image/image1.jpeg" class="w-1/3 h-full object-cover" alt="Impression">
                 <img src="image/image2.jpeg" class="w-1/3 h-full object-cover" alt="Design Graphique">
@@ -327,11 +327,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
         </div>
         
-        <!-- Overlay sombre pour maintenir le texte lisible -->
+        
         <div class="absolute inset-0 bg-gray-900/80"></div>
     </div>
 
-    <!-- Contenu principal (Au-dessus des images grâce à z-10) -->
+   
     <div class="relative z-10 py-8 px-4 mx-auto max-w-screen-xl text-center lg:py-16 lg:px-12">
         <a href="#histoire" class="inline-flex justify-between items-center py-1 px-1 pr-4 mb-7 text-sm text-gray-700 bg-gray-100/90 rounded-full dark:bg-gray-800/80 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 mt-14 backdrop-blur-sm" role="alert">
             <span class="text-xs bg-slate-800 rounded-full text-white px-4 py-1.5 mr-3">Notre Histoire</span> 
@@ -395,7 +395,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     <div class="max-w-screen-xl px-4 mx-auto lg:px-6">
         <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12 items-center">
             
-            <!-- Colonne Gauche : Texte développé -->
+           
             <div data-aos="fade-right"
      data-aos-offset="300"
      data-aos-easing="ease-in-sine">
@@ -416,7 +416,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                     Ce qui fait notre force, c'est notre engagement absolu envers l'excellence et l'innovation. En alliant une créativité moderne à un service rapide, soigné et compétitif, nous veillons à ce que chaque support reflète parfaitement votre identité ou sublime vos espaces. Chez BM COMPANY, votre satisfaction est notre priorité.
                 </p>
 
-                <!-- Points forts / Valeurs de l'entreprise -->
+                
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-gray-200 ">
                     <div class="flex items-start">
                         <div class="flex-shrink-0 p-2 bg-primary-100 text-primary-600 rounded-lg  ">
@@ -444,7 +444,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Colonne Droite  Image stylisé -->
+            
             <div class="relative"  data-aos="fade-up"
      data-aos-anchor-placement="center-bottom">
                 <div class="relative overflow-hidden rounded-2xl shadow-xl">
@@ -464,7 +464,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <section class="py-16 bg-gray-900 " id="histoire">
     <div class="max-w-screen-xl px-4 mx-auto lg:px-6">
         
-        <!-- En-tête de section -->
+      
         <div class="max-w-3xl mx-auto text-center mb-12 lg:mb-16">
             <span class="text-sm font-bold tracking-wider text-white uppercase">Parcours & Vision</span>
             <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-white  sm:text-4xl">
@@ -475,14 +475,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
         </div>
 
-        <!-- Timeline Frise Chronologique -->
+     
         <div class="relative border-l border-gray-300  max-w-3xl mx-auto pl-6 sm:pl-8 space-y-12">
             
-            <!-- Étape 1 : Genèse -->
+           
             <div class="relative group" data-aos="fade-down"
      data-aos-easing="linear"
      data-aos-duration="1500">
-                <!-- Puce de la timeline -->
+               
                 <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 flex items-center justify-center w-8 h-8 bg-primary-600 rounded-full ring-8 ring-gray-50  text-white font-bold text-xs">
                     01
                 </div>
@@ -495,11 +495,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Étape 2 : Diversification -->
+           
             <div class="relative group" data-aos="fade-down"
      data-aos-easing="linear"
      data-aos-duration="1500">
-                <!-- Puce de la timeline -->
+               
                 <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 flex items-center justify-center w-8 h-8 bg-primary-600 rounded-full ring-8 ring-gray-50  text-white font-bold text-xs">
                     02
                 </div>
@@ -512,11 +512,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Étape 3 : Aujourd'hui et demain -->
+            
             <div class="relative group" data-aos="fade-down"
      data-aos-easing="linear"
      data-aos-duration="1500">
-                <!-- Puce de la timeline -->
+                
                 <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 flex items-center justify-center w-8 h-8 bg-primary-600 rounded-full ring-8 ring-gray-50  text-white font-bold text-xs">
                     03
                 </div>
@@ -538,7 +538,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <section class="py-16 bg-white ">
     <div class="max-w-screen-xl px-4 mx-auto lg:px-6">
         
-        <!-- En-tête de la section -->
+       
         <div class="max-w-3xl mx-auto text-center mb-12 lg:mb-16">
             <span class="text-sm font-bold tracking-wider text-primary-600  uppercase"></span>
             <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-gray-900  sm:text-4xl">
@@ -549,10 +549,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
         </div>
 
-        <!-- Grille des piliers / Cartes de mission -->
+        
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             
-            <!-- Carte 1 : Notre Mission -->
+            
             <div class="p-6 bg-gray-900  rounded-2xl border border-gray-100  hover:border-primary-500  transition-all duration-300 group" data-aos="zoom-out-right">
                 <div class="w-12 h-12 flex items-center justify-center bg-primary-100  text-white dark:text-primary-400 rounded-xl mb-5 group-hover:scale-110 transition-transform">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -565,7 +565,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
 
-            <!-- Carte 2 : Notre Vision -->
+          
             <div class="p-6 bg-gray-900  rounded-2xl border border-gray-100  hover:border-primary-500  transition-all duration-300 group" data-aos="zoom-out-left">
                 <div class="w-12 h-12 flex items-center justify-center bg-primary-100  text-white dark:text-primary-400 rounded-xl mb-5 group-hover:scale-110 transition-transform">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -579,7 +579,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
 
-            <!-- Carte 3 : Qualité & Précision -->
+            
             <div class="p-6 bg-gray-900  rounded-2xl border border-gray-100  hover:border-primary-500  transition-all duration-300 group" data-aos="zoom-out-right">
                 <div class="w-12 h-12 flex items-center justify-center bg-primary-100  text-white dark:text-primary-400 rounded-xl mb-5 group-hover:scale-110 transition-transform">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -592,7 +592,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
 
-            <!-- Carte 4 : Satisfaction Client -->
+            
             <div class="p-6 bg-gray-900  rounded-2xl border border-gray-100  hover:border-white  transition-all duration-300 group " data-aos="zoom-out-left">
                 <div class="w-12 h-12 flex items-center justify-center bg-primary-100  text-white rounded-xl mb-5 group-hover:scale-110 transition-transform">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -614,7 +614,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <section class="py-16 bg-white " id="equipe">
     <div class="max-w-screen-xl px-4 mx-auto lg:px-6">
         
-        <!-- En-tête de section -->
+        
         <div class="max-w-3xl mx-auto text-center mb-12 lg:mb-16">
             <span class="text-sm font-bold tracking-wider text-primary-600  uppercase">Nos Talents</span>
             <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-gray-900  sm:text-4xl">
@@ -625,10 +625,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
         </div>
 
-        <!-- Grille des 6 membres de l'équipe -->
+       
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             
-            <!-- Membre 1 : Fondateur (Baye Mor Leye) -->
+            
             <div class="bg-white  rounded-2xl shadow-md border-2 border-primary-500 overflow-hidden flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300"  data-aos="fade-down">
                 <div>
                     <div class="relative h-70 bg-gray-200 ">
@@ -645,7 +645,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Membre 2 : Responsable Production (Mouhamed Lamine Diop) -->
+            
             <div class="bg-white  rounded-2xl shadow-sm border border-gray-100  overflow-hidden flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300"  data-aos="fade-down">
                 <div>
                     <div class="relative h-70 bg-gray-200 ">
@@ -662,7 +662,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Membre 3 : Responsable Marketing (Fatou Leye) -->
+            
             <div class="bg-white  rounded-2xl shadow-sm border border-gray-100  overflow-hidden flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300" data-aos="fade-down">
                 <div>
                     <div class="relative h-70 bg-gray-200 ">
@@ -679,7 +679,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Membre Secrétaire et Community Manager (Adama Seck) -->
+            
             <div class="bg-white  rounded-2xl shadow-sm border border-gray-100  overflow-hidden flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300" data-aos="fade-down">
                 <div>
                     <div class="relative h-65 bg-gray-200 ">
@@ -696,7 +696,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Membre 5 : Infographe (Papis Diaw) -->
+            
             <div class="bg-white  rounded-2xl shadow-sm border border-gray-100  overflow-hidden flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300" data-aos="fade-down">
                 <div>
                     <div class="relative h-70 bg-gray-200">
@@ -713,7 +713,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Membre 6 : Développeur Web (Mouhamed Diop) -->
+         
             <div class="bg-white  rounded-2xl shadow-sm border border-gray-100  overflow-hidden flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300" data-aos="fade-down">
                 <div>
                     <div class="relative h-65 bg-gray-200 ">
@@ -790,7 +790,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <section class="py-16 bg-white">
     <div class="max-w-screen-xl px-4 mx-auto lg:px-6">
         
-        <!-- En-tête de la section -->
+       
         <div class="max-w-3xl mx-auto text-center mb-12 lg:mb-16">
             <span class="text-sm font-bold tracking-wider text-primary-600 uppercase">Processus de Travail</span>
             <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
@@ -801,13 +801,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
         </div>
 
-        <!-- Grille des étapes du processus -->
+       
         <div class="relative grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 md:gap-12">
             
-            <!-- Ligne de connexion horizontale (uniquement sur grand écran lg) -->
+            
           
 
-            <!-- Étape 1 : Écoute & Brief -->
+            
             <div class="relative z-10 flex flex-col items-center text-center group">
                 <div class="flex items-center justify-center w-20 h-20 mb-6 bg-primary-100 text-primary-600 rounded-full ring-8 ring-white group-hover:scale-110 transition-transform duration-300">
                     <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -821,7 +821,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
 
-            <!-- Étape 2 : Création & Design -->
+            
             <div class="relative z-10 flex flex-col items-center text-center group">
                 <div class="flex items-center justify-center w-20 h-20 mb-6 bg-primary-100 text-primary-600 rounded-full ring-8 ring-white group-hover:scale-110 transition-transform duration-300">
                     <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -835,7 +835,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
 
-            <!-- Étape 3 : Production & Impression -->
+            
             <div class="relative z-10 flex flex-col items-center text-center group">
                 <div class="flex items-center justify-center w-20 h-20 mb-6 bg-primary-100 text-primary-600 rounded-full ring-8 ring-white group-hover:scale-110 transition-transform duration-300">
                     <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -849,7 +849,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
 
-            <!-- Étape 4 : Finition & Livraison -->
+           
             <div class="relative z-10 flex flex-col items-center text-center group">
                 <div class="flex items-center justify-center w-20 h-20 mb-6 bg-primary-100 text-primary-600 rounded-full ring-8 ring-white group-hover:scale-110 transition-transform duration-300">
                     <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -872,7 +872,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <section class="py-16 bg-white">
     <div class="max-w-screen-xl px-4 mx-auto lg:px-6">
         
-        <!-- En-tête de la section -->
+        
         <div class="max-w-3xl mx-auto text-center mb-16">
             <span class="text-sm font-bold tracking-wider text-primary-600 uppercase">Nos Atouts</span>
             <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
@@ -883,10 +883,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
         </div>
 
-        <!-- Section Liste d'atouts (Sans cartes) -->
+        
         <div class="max-w-4xl mx-auto divide-y divide-gray-100">
             
-            <!-- Atout 1 -->
+          
             <div class="py-8 flex flex-col md:flex-row items-start gap-6">
                 <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-primary-50 text-primary-600">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -901,7 +901,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Atout 2 -->
+       
             <div class="py-8 flex flex-col md:flex-row items-start gap-6">
                 <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-primary-50 text-primary-600">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -916,7 +916,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </div>
             </div>
 
-            <!-- Atout 3 -->
+          
             <div class="py-8 flex flex-col md:flex-row items-start gap-6">
                 <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-primary-50 text-primary-600">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -933,7 +933,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
         </div>
 
-        <!-- Pied de section épuré -->
+       
         <div class="mt-12 text-center pt-8 border-t border-gray-100">
             <a href="https://wa.me/221772484637" target="_blank" class="inline-flex items-center gap-2 text-primary-600 font-bold hover:text-primary-700 transition-colors">
                 <span>Discuter de votre projet sur WhatsApp (77 248 46 37)</span>
@@ -1029,7 +1029,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 </script>
 
 
-    <!-- SCRIPT JS AVEC DÉPANNAGE SIMPLIFIÉ -->
+    
     <script>
         function animateCounters() {
             const counters = document.querySelectorAll('.counter');
@@ -1051,23 +1051,23 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             });
         }
 
-        // Vérifie si le navigateur supporte l'IntersectionObserver, sinon déclenche immédiatement
+      
         if ('IntersectionObserver' in window) {
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         animateCounters();
-                        observer.disconnect(); // S'exécute une seule fois
+                        observer.disconnect(); 
                     }
                 });
-            }, { threshold: 0.2 }); // Déclenche dès que 20% de la section est visible
+            }, { threshold: 0.2 }); 
 
             document.addEventListener('DOMContentLoaded', () => {
                 const section = document.getElementById('chiffres-cles');
                 if (section) observer.observe(section);
             });
         } else {
-            // Sécurité si l'observer échoue
+          
             window.addEventListener('load', animateCounters);
         }
     </script>

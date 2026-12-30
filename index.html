@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="./dist/output.css">
     <link rel="shortcut icon" href="image/logo bm.png" type="image/x-icon">
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-<!-- Flowbite CSS -->
+
   <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet"/>
   <link rel="stylesheet"href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -20,7 +20,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   
-  <!-- Flowbite CSS -->
+
   <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet"/>
   <link rel="stylesheet"href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
 <script>
@@ -172,11 +172,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
  <nav class="bg-slate-800 fixed w-full z-20 top-0 start-0 border-b border-default overflow-hidden">
   
-  <!-- Style CSS dédié aux très petits écrans (< 400px) -->
+  
   <style>
     @media (max-width: 400px) {
       .brand-title {
-        font-size: 0.875rem !important; /* Réduit la taille du titre BM COMPANY */
+        font-size: 0.875rem !important; 
       }
       .nav-container {
         padding-left: 0.5rem !important;
@@ -191,19 +191,19 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
   <div class="nav-container max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 gap-2 md:gap-0">
     
-    <!-- Logo & Titre (Resserrés pour petits écrans) -->
+    
     <a href="#" class="flex items-center space-x-2 sm:space-x-3 rtl:space-x-reverse min-w-0 shrink">
         <img src="image/logo bm.png" class="logo-img h-7 shrink-0" alt="Logo BM Company" />
         <span class="brand-title self-center text-lg sm:text-xl text-heading font-semibold text-gray-200 truncate">BM COMPANY</span>
     </a>
 
-    <!-- Bouton Burger (S'assure de ne jamais shrink/disparaître) -->
+    
     <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-white rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary shrink-0 ml-auto" aria-controls="navbar-default" aria-expanded="false">
         <span class="sr-only">Open main menu</span>
         <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
     </button>
 
-    <!-- Menu déroulant -->
+   
     <div class="hidden w-full md:block md:w-auto" id="navbar-default">
       <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
         <li>
@@ -230,10 +230,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 </nav>
 
 
-<!-- header -->
 <section class="relative bg-gray-900 dark:bg-gray-900 overflow-hidden min-h-screen flex items-center w-full max-w-full">
     
-    <!-- Style CSS personnalisé corrigé (évite de dépasser la largeur de l'écran) -->
+   
     <style>
         @keyframes scrollBackground {
             0% { transform: translateX(0); }
@@ -246,18 +245,18 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         }
     </style>
 
-    <!-- Arrière-plan Carrousel (w-full + max-w-full ajoutés pour stopper le débordement) -->
+  
     <div class="absolute inset-0 z-0 overflow-hidden w-full max-w-full">
         <div class="animate-scroll-fast h-full">
             
-            <!-- Premier groupe d'images -->
+           
             <div class="flex w-1/2 h-full shrink-0">
                 <img src="image/image1.jpeg" class="w-1/3 h-full object-cover" alt="Impression">
                 <img src="image/image2.jpeg" class="w-1/3 h-full object-cover" alt="Design Graphique">
                 <img src="image/image3.jpeg" class="w-1/3 h-full object-cover" alt="Textile et Personnalisation">
             </div>
 
-            <!-- Deuxième groupe d'images (Duplicata) -->
+            
             <div class="flex w-1/2 h-full shrink-0">
                 <img src="image/image1.jpeg" class="w-1/3 h-full object-cover" alt="Impression">
                 <img src="image/image2.jpeg" class="w-1/3 h-full object-cover" alt="Design Graphique">
@@ -266,7 +265,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
         </div>
         
-        <!-- Overlay sombre pour maintenir le texte lisible -->
+       
         <div class="absolute inset-0 bg-gray-900/80"></div>
     </div>
 
@@ -330,7 +329,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     </div>
 </section>
 
-<!-- CSS des animations pour le fondu enchaîné -->
+
 <style>
   @keyframes bgFade {
     0%, 100% { opacity: 0; }
@@ -387,7 +386,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
 
       <div class="space-y-8 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-12 md:space-y-0 bg-gray-900 dark:bg-gray-800 p-8 rounded-lg">
-          <!-- Pôle 1 : Cadres Photo Premium -->
+         
           <div data-aos="zoom-in">
               <div class="flex justify-center items-center mb-4 w-10 h-10 rounded-full bg-primary-100 lg:h-12 lg:w-12 " data-aos="fade-up">
                   <svg class="w-5 h-5 text-white lg:w-6 lg:h-6 " fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -398,7 +397,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
               <p class="text-gray-500 dark:text-gray-400">Des encadrements haut de gamme disponibles en bois de qualité, aluminium moderne ou finitions en verre au design totalement unique.</p>
           </div>
           
-          <!-- Pôle 2 : Décoration & Cadeaux -->
+          
           <div data-aos="zoom-in">
               <div class="flex justify-center items-center mb-4 w-10 h-10 rounded-full bg-primary-100 lg:h-12 lg:w-12 dark:bg-primary-900">
                   <svg class="w-5 h-5 text-white lg:w-6 lg:h-6 dark:text-primary-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -409,7 +408,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
               <p class="text-gray-500 dark:text-gray-400">Sublimez vos espaces de vie avec nos tableaux en PVC muraux, nos miroirs décoratifs exclusifs ou nos magnifiques tableaux religieux (Ayatoul Kourssiyou).</p>
           </div>
 
-          <!-- Pôle 3 : Textile Personnalisé -->
+         
           <div data-aos="zoom-in">
               <div class="flex justify-center items-center mb-4 w-10 h-10 rounded-full bg-primary-100 lg:h-12 lg:w-12 dark:bg-primary-900">
                   <svg class="w-5 h-5 text-white lg:w-6 lg:h-6 " fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -420,7 +419,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
               <p class="text-gray-500 dark:text-gray-400">Portez fièrement vos couleurs. Personnalisation professionnelle de T-shirts, de polos premium de style Lacoste et de casquettes ajustées.</p>
           </div>
 
-          <!-- Pôle 4 : Objets Personnalisés -->
+        
           <div data-aos="zoom-in">
               <div class="flex justify-center items-center mb-4 w-10 h-10 rounded-full bg-primary-100 lg:h-12 lg:w-12 dark:bg-primary-900">
                   <svg class="w-5 h-5 text-white lg:w-6 lg:h-6 " fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -431,7 +430,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
               <p class="text-gray-500 dark:text-gray-400">Des idées cadeaux idéales pour marquer les esprits : tasses graphiques, thermos isothermes et coques de protection pour téléphones.</p>
           </div>
 
-          <!-- Pôle 5 : Design Graphique -->
+          
           <div data-aos="zoom-in">
               <div class="flex justify-center items-center mb-4 w-10 h-10 rounded-full bg-primary-100 lg:h-12 lg:w-12 dark:bg-primary-900">
                   <svg class="w-5 h-5 text-white lg:w-6 lg:h-6 " fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -442,7 +441,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
               <p class="text-gray-500 dark:text-gray-400">Création sur mesure de votre identité de marque : conception de logos uniques, d'affiches publicitaires impactantes et de flyers modernes.</p>
           </div>
 
-          <!-- Pôle 6 : Impression tous supports -->
+       
           <div data-aos="zoom-in">
               <div class="flex justify-center items-center mb-4 w-10 h-10 rounded-full bg-primary-100 lg:h-12 lg:w-12 dark:bg-primary-900" >
                   <svg class="w-5 h-5 text-white lg:w-6 lg:h-6 " fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -463,7 +462,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
   <div class="mx-auto max-w-screen-xl px-4 2xl:px-0">
     <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
       
-      <!-- Texte de présentation gauche -->
+     
       <div>
         
         <p class="mt-4 text-lg text dark:text-gray-400 sm:text-xl">
@@ -474,9 +473,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         </p>
       </div>
 
-      <!-- Grille de points clés droite -->
+     
       <div class="grid gap-6 sm:grid-cols-2">
-        <!-- Point 1 : Qualité Professionnelle -->
+       
         <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900" data-aos="fade-up"
      data-aos-anchor-placement="bottom-bottom" >
           <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-100 text-primary-600 dark:bg-primary-900 dark:text-white">
@@ -488,7 +487,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
           <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Des matériaux premium (bois, alu, PVC) pour un rendu haut de gamme.</p>
         </div>
 
-        <!-- Point 2 : Créativité Moderne -->
+       
         <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900" data-aos="fade-up"
      data-aos-anchor-placement="bottom-bottom">
           <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-100 text-primary-600 dark:bg-primary-900 dark:text-white">
@@ -500,7 +499,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
           <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Des concepts uniques et modernes adaptés aux dernières tendances.</p>
         </div>
 
-        <!-- Point 3 : Service Rapide & Soigné -->
+      
         <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900" data-aos="fade-up"
      data-aos-anchor-placement="bottom-bottom">
           <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-100 text-primary-600 dark:bg-primary-900 dark:text-white">
@@ -512,7 +511,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
           <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Le respect total de vos délais sans jamais compromettre les finitions.</p>
         </div>
 
-        <!-- Point 4 : Prix Compétitifs -->
+       
         <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900" data-aos="fade-up"
      data-aos-anchor-placement="bottom-bottom">
           <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-100 text-primary-600 dark:bg-primary-900 dark:text-white">
@@ -533,7 +532,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
 <h1 class="text-5xl font-bold text-heading ml-8 mt-8">BM COMPANY<small class="ms-2 font-medium text-body">Nos réalisations</small></h1>
 
-<!-- Conteneur principal qui centre TOUT au milieu de la page -->
+
 <div class="flex min-h-screen w-full items-center justify-center bg-gray-50 px-4 py-12 ">
 
     
@@ -546,31 +545,31 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 Découvrez en images notre savoir-faire à travers une sélection de nos plus belles réalisations. Des cadres photo premium aux finitions soignées jusqu'aux textiles personnalisés, en passant par nos créations graphiques sur mesure et nos impressions grand format, chaque projet illustre notre engagement envers la qualité et le détail. Nous mettons un point d'honneur à transformer les idées de nos clients en supports visuels uniques, percutants et durables. Laissez-vous inspirer par notre portfolio et projetez votre propre identité à travers des supports conçus pour marquer les esprits et sublimer vos espaces.
             </p>
 
-            <!-- Carrousel -->
+            
             <div class="relative h-[90vh] overflow-hidden rounded-xl shadow-lg">
 
-                <!-- Item 1 -->
+             
                 <div class="hidden duration-700 ease-in-out z-0" data-carousel-item="active">
                     <img src="image/image1.jpeg"
                         class="absolute top-0 left-0 block w-full h-full object-cover"
                         alt="Concours 1">
                 </div>
 
-                <!-- Item 2 -->
+               
                 <div class="hidden duration-700 ease-in-out z-0" data-carousel-item>
                     <img src="image/image2.jpeg"
                         class="absolute top-0 left-0 block w-full h-full object-cover"
                         alt="Concours 2">
                 </div>
 
-                <!-- Item 3 -->
+               
                 <div class="hidden duration-700 ease-in-out z-0" data-carousel-item>
                     <img src="image/image3.jpeg"
                         class="absolute top-0 left-0 block w-full h-full object-cover"
                         alt="Concours 3">
                 </div>
 
-                <!-- Item 4 -->
+               
                 <div class="hidden duration-700 ease-in-out z-0" data-carousel-item>
                     <img src="image/image4.jpeg"
                         class="absolute top-0 left-0 block w-full h-full object-cover"
@@ -586,7 +585,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
             </div>
 
-            <!-- Indicateurs -->
             <div class="absolute bottom-5 left-1/2 z-30 flex -translate-x-1/2 space-x-3">
                 <button type="button" class="h-3 w-3 rounded-full bg-white" data-carousel-slide-to="0"></button>
                 <button type="button" class="h-3 w-3 rounded-full bg-white/50 hover:bg-white" data-carousel-slide-to="1"></button>
@@ -595,7 +593,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 <button type="button" class="h-3 w-3 rounded-full bg-white/50 hover:bg-white" data-carousel-slide-to="4"></button>
             </div>
 
-            <!-- Bouton précédent -->
+           
             <button type="button"
                 class="absolute top-0 left-0 z-30 flex h-full items-center justify-center px-4 cursor-pointer group"
                 data-carousel-prev>
@@ -607,7 +605,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </span>
             </button>
 
-            <!-- Bouton suivant -->
+            
             <button type="button"
                 class="absolute top-0 right-0 z-30 flex h-full items-center justify-center px-4 cursor-pointer group"
                 data-carousel-next>
@@ -631,12 +629,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <section class="bg-white py-8 antialiased  md:py-16" id="methodes">
   <div class="mx-auto max-w-screen-xl px-4 2xl:px-0">
     
-    <!-- Grille principale à 2 colonnes sur grand écran -->
+    
     <div class="grid gap-12 lg:grid-cols-2 lg:items-start">
       
-      <!-- Colonne Gauche : Introduction et Étapes de travail -->
+     
       <div>
-        <!-- En-tête de la section avec le texte d'origine -->
+       
         <div class="mb-8">
           <h2 class="text-3xl font-extrabold tracking-tight text-gray-900  sm:text-4xl">
             Notre processus de travail
@@ -646,10 +644,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
           </p>
         </div>
 
-        <!-- Composant de Chronologie (Timeline) Flowbite -->
         <ol class="relative border-s border-gray-200 dark:border-gray-700">
           
-          <!-- Étape 1 : Le Brief & L'Écoute -->
+         
           <li class="mb-10 ms-6" data-aos="fade-right">
             <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 ring-8 ring-white dark:bg-primary-900 dark:ring-gray-900">
               <svg class="h-3 w-3 text-primary-600 dark:text-primary-300" aria-hidden="true" xmlns="http://w3.org" fill="currentColor" viewBox="0 0 20 20">
@@ -665,7 +662,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
           </li>
 
-          <!-- Étape 2 : Conception Graphique -->
+          
           <li class="mb-10 ms-6" data-aos="fade-left">
             <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 ring-8 ring-white dark:bg-primary-900 dark:ring-gray-900">
               <svg class="h-3 w-3 text-primary-600 dark:text-primary-300" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -678,7 +675,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
           </li>
 
-          <!-- Étape 3 : Production & Impression -->
+        
           <li class="mb-10 ms-6" data-aos="fade-right">
             <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 ring-8 ring-white dark:bg-primary-900 dark:ring-gray-900">
               <svg class="h-3 w-3 text-primary-600 dark:text-primary-300" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -691,7 +688,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </p>
           </li>
 
-          <!-- Étape 4 : Contrôle Qualité & Livraison -->
+          
           <li class="ms-6" data-aos="fade-left">
             <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 ring-8 ring-white dark:bg-primary-900 dark:ring-gray-900">
               <svg class="h-3 w-3 text-primary-600 dark:text-primary-300" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -707,7 +704,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         </ol>
       </div>
 
-      <!-- Colonne Droite : Image d'illustration qui s'aligne sur la hauteur disponible -->
+      
       <div class="mt-6 lg:mt-0 lg:sticky lg:top-8">
         <img src="image/bayemor.jpeg" class="w-full h-90 rounded-xl object-cover shadow-lg md:h-[500px] lg:h-[800px]" alt="Processus de création de BM COMPANY">
       </div>
@@ -952,17 +949,16 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
   </div>
 </section>
 
-<!-- Modal Succès / Erreur sur fond bg-slate-900 -->
+
 <div id="modal-status" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
   <div class="relative w-full max-w-md p-6 bg-slate-900 rounded-2xl shadow-2xl text-center text-white border border-slate-800 transform transition-all">
-    <!-- Icône dynamique -->
+    
     <div id="modal-icon" class="mx-auto mb-4 flex items-center justify-center w-12 h-12 rounded-full"></div>
     
-    <!-- Titre et Message -->
+   
     <h3 id="modal-title" class="mb-2 text-xl font-bold"></h3>
     <p id="modal-message" class="mb-6 text-sm text-slate-300"></p>
     
-    <!-- Bouton de fermeture -->
     <button id="modal-close-btn" type="button" class="w-full py-2.5 px-5 text-sm font-medium text-slate-900 bg-white rounded-lg hover:bg-slate-100 focus:ring-4 focus:outline-none focus:ring-slate-500 transition-colors">
       Fermer
     </button>
@@ -979,7 +975,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="md:flex md:justify-between">
             <div class="mb-6 md:mb-0 max-w-sm">
                 <a href="#" class="flex items-center mb-3">
-                    <!-- Logo BM Company -->
+                    
                     <img src="image/logo bm.png" class="h-8 mr-3" alt="Logo BM Company" />    
                     <span class="self-center text-2xl font-bold whitespace-nowrap text-white">BM COMPANY</span>
                 </a>
